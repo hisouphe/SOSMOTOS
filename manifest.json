@@ -1,0 +1,23 @@
+{
+  "name": "SOSMOTO - Socorro e Serviços",
+  "short_name": "SOSMOTO",
+  "description": "Seu aplicativo de socorro e serviços de emergência para motocicletas.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F0F2F5",
+  "theme_color": "#EF4444",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "orientation": "portrait",
+  "scope": "/"
+}
